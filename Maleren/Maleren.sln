@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maleren.Domain", "Maleren.Domain\Maleren.Domain.csproj", "{B97AB9D6-78CB-42D3-BFD5-B2EC14C3DE8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maleren.Infrastructor", "Maleren.Infrastructor\Maleren.Infrastructor.csproj", "{D1962485-59B2-4A89-8564-CF71090F6378}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maleren.Application", "Maleren.Application\Maleren.Application.csproj", "{23E058B5-ADEC-4CB2-9E5F-2C0D5C0EC940}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maleren.UI", "Maleren.UI\Maleren.UI.csproj", "{D6968102-116E-4BBA-BA66-DD711013A651}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Maleren.CrossCut", "Maleren.CrossCut\Maleren.CrossCut.csproj", "{46F132E8-A0D8-439E-ACAD-C665BBDA09C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MalerenTest", "MalerenTest\MalerenTest.csproj", "{52F68692-06CB-4EF8-8A8E-73CA4A2CD027}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B97AB9D6-78CB-42D3-BFD5-B2EC14C3DE8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B97AB9D6-78CB-42D3-BFD5-B2EC14C3DE8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B97AB9D6-78CB-42D3-BFD5-B2EC14C3DE8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B97AB9D6-78CB-42D3-BFD5-B2EC14C3DE8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1962485-59B2-4A89-8564-CF71090F6378}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1962485-59B2-4A89-8564-CF71090F6378}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1962485-59B2-4A89-8564-CF71090F6378}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1962485-59B2-4A89-8564-CF71090F6378}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23E058B5-ADEC-4CB2-9E5F-2C0D5C0EC940}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23E058B5-ADEC-4CB2-9E5F-2C0D5C0EC940}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23E058B5-ADEC-4CB2-9E5F-2C0D5C0EC940}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23E058B5-ADEC-4CB2-9E5F-2C0D5C0EC940}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6968102-116E-4BBA-BA66-DD711013A651}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6968102-116E-4BBA-BA66-DD711013A651}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6968102-116E-4BBA-BA66-DD711013A651}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6968102-116E-4BBA-BA66-DD711013A651}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46F132E8-A0D8-439E-ACAD-C665BBDA09C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46F132E8-A0D8-439E-ACAD-C665BBDA09C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46F132E8-A0D8-439E-ACAD-C665BBDA09C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46F132E8-A0D8-439E-ACAD-C665BBDA09C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52F68692-06CB-4EF8-8A8E-73CA4A2CD027}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F68692-06CB-4EF8-8A8E-73CA4A2CD027}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F68692-06CB-4EF8-8A8E-73CA4A2CD027}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F68692-06CB-4EF8-8A8E-73CA4A2CD027}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58AB313D-8618-41F0-BEB1-9D26B1BC0798}
+	EndGlobalSection
+EndGlobal

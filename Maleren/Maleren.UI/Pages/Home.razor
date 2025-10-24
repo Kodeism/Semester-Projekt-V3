@@ -1,0 +1,117 @@
+﻿@page "/"
+@using Maleren.Domain.Entities;
+@using Maleren.UI.SharedElements;
+
+<h2 class="text-center mb-4">Product Catalog</h2>
+<ProductCardGridRender Products="products" />
+
+@code{
+    List<Product> products = new List<Product>
+        {
+            new Product
+            {
+                Name = "Wireless Mouse",
+                Description = "Ergonomic wireless mouse with USB receiver",
+                Price = 25.99m,
+                ImageUrl = "https://groencomputer.dk/wp-content/uploads/2024/03/95646767_9430620100.jpg"
+            },
+            new Product
+            {
+                Name = "Mechanical Keyboard",
+                Description = "RGB backlit mechanical keyboard with blue switches",
+                Price = 79.99m,
+                ImageUrl = "https://media.wired.com/photos/65b0438c22aa647640de5c75/master/pass/Mechanical-Keyboard-Guide-Gear-GettyImages-1313504623.jpg"
+            },
+            new Product
+            {
+                Name = "Noise Cancelling Headphones",
+                Description = "Wireless over-ear headphones with noise cancellation",
+                Price = 199.99m,
+                ImageUrl = "https://www.lydspecialisten.dk/cdn/shop/products/KEF-Mu7-Charcoal-Grey-perspective.jpg?v=1697452700&width=1920"
+            },
+            new Product
+            {
+                Name = "4K Monitor",
+                Description = "27-inch 4K UHD display with HDR support",
+                Price = 349.99m,
+                ImageUrl = "https://cdn.thewirecutter.com/wp-content/media/2025/03/BEST-BUDGET-MONITOR-2048px-0007.jpg?auto=webp&quality=75&width=1024"
+            },
+            new Product
+            {
+                Name = "Gaming Chair",
+                Description = "Adjustable ergonomic gaming chair with lumbar support",
+                Price = 179.99m,
+                ImageUrl = "https://geekd.dk/cdn/shop/files/ec784221699146a04900b89dd92714eb.jpg?v=1725372979&width=1214"
+            },
+            new Product
+            {
+                Name = "Smart Watch",
+                Description = "Water-resistant smartwatch with heart rate monitoring",
+                Price = 129.99m,
+                ImageUrl = "https://www.mytrendyphone.dk/images/Unisex-Sports-Smartwatch-MX40-1-39-BlackNone-28052024-00-p.webp"
+            },
+            new Product
+            {
+                Name = "Bluetooth Speaker",
+                Description = "Portable Bluetooth speaker with 12-hour battery life",
+                Price = 59.99m,
+                ImageUrl = "https://m.media-amazon.com/images/I/718yxonHN8L._UF894,1000_QL80_.jpg"
+            },
+            new Product
+            {
+                Name = "External Hard Drive",
+                Description = "1TB portable USB 3.0 external hard drive",
+                Price = 64.99m,
+                ImageUrl = "https://csdam.net/digitalcontent/0/5651/56518887.jpg"
+            },
+            new Product
+            {
+                Name = "Laptop Stand",
+                Description = "Adjustable aluminum laptop stand with cooling vents",
+                Price = 34.99m,
+                ImageUrl = "https://www.tabletcovers.dk/cdn/shop/files/1_max_99a1c9ad-d026-4613-bdc5-c7db87057d36.jpg?v=1731639217&width=1000"
+            },
+            new Product
+            {
+                Name = "Webcam",
+                Description = "Full HD 1080p webcam with built-in microphone",
+                Price = 49.99m,
+                ImageUrl = "https://img.av-connection.com/2/AVimg_45689.jpg"
+            },
+            new Product
+            {
+                Name = "USB-C Hub",
+                Description = "7-in-1 USB-C hub with HDMI, USB 3.0, and SD card slots",
+                Price = 44.99m,
+                ImageUrl = "https://cdn.sandberg.world/products/images/lg/333-67_lg.jpg"
+            },
+            new Product
+            {
+                Name = "Wireless Charger",
+                Description = "Fast charging wireless pad compatible with iPhone and Android",
+                Price = 29.99m,
+                ImageUrl = "https://m.media-amazon.com/images/I/51pbKzrAd9L.jpg"
+            },
+            new Product
+            {
+                Name = "LED Desk Lamp",
+                Description = "Adjustable LED desk lamp with USB charging port",
+                Price = 39.99m,
+                ImageUrl = "https://m.media-amazon.com/images/I/61H49SeYn3L._UF894,1000_QL80_.jpg"
+            },
+            new Product
+            {
+                Name = "Wireless Earbuds",
+                Description = "Noise isolating wireless earbuds with charging case",
+                Price = 89.99m,
+                ImageUrl = "https://www.leafstudios.in/cdn/shop/files/1_6b54ff34-acdd-40e6-a08a-f2bfa33a1c7a_800x.png?v=1718706988"
+            },
+            new Product
+            {
+                Name = "Smartphone Gimbal",
+                Description = "3-axis handheld smartphone stabilizer for smooth video",
+                Price = 119.99m,
+                ImageUrl = "https://m.media-amazon.com/images/I/31HRwLphzcL._UF1000,1000_QL80_.jpg"
+            }
+        };
+}

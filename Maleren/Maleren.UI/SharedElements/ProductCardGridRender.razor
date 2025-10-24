@@ -1,0 +1,11 @@
+﻿@using Maleren.Domain.Entities;
+<div class="product-grid">
+    @foreach (var product in Products)
+    {
+        <ObjectCardRender Name="@product.Name" Price="@product.Price" Description="@product.Description" ImageUrl="@product.ImageUrl" Buttontxt="Add to Cart" />
+    }
+</div>
+@code {
+    [Parameter, EditorRequired]
+    public List<Product> Products { get; set; } = null!;
+}
