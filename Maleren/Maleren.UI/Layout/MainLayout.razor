@@ -1,13 +1,11 @@
 ﻿@inherits LayoutComponentBase
 <div class="page">
     <main>
-        <div class="topnav">
-            <NavMenu />
-        </div>
-        <div class="top-row px-4">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
-        </div>
-
+        <nav class="navbar navbar-expand-sm navbar-light bg-white sticky-top">
+            <div class="container-fluid">
+                <NavMenu />
+            </div>
+        </nav>
         <article class="content px-4">
             @Body
         </article>
